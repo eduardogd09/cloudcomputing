@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mercantis</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Mercado online</p>
+        <h1>Mercantis</h1>
+        <p class="subtitle">Produtos selecionados para casa, rotina e tecnologia.</p>
+      </div>
+      <a class="cart-pill" href="#cart">Ver carrinho</a>
+    </header>
+
+    <main class="layout">
+      <section class="panel intro-panel">
+        <div>
+          <h2>Compre de forma simples</h2>
+          <p>
+            Cadastre-se, acesse sua conta, escolha produtos no catalogo e finalize seu pedido em poucos passos.
+          </p>
+        </div>
+        <div class="promo-box">
+          <strong>Entrega Mercantis</strong>
+          <span>Selecao atualizada, carrinho rapido e atendimento para novos clientes.</span>
+        </div>
+      </section>
+
+      <section class="grid two-columns">
+        <article class="panel">
+          <h2>Criar conta</h2>
+          <form id="signupForm" novalidate>
+            <label>
+              Nome
+              <input id="signupName" name="name" autocomplete="name" maxlength="80" required>
+            </label>
+            <label>
+              E-mail
+              <input id="signupEmail" name="email" type="email" autocomplete="email" maxlength="120" required>
+            </label>
+            <label>
+              Senha
+              <input id="signupPassword" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            </label>
+            <button type="submit">Cadastrar</button>
+          </form>
+          <p id="signupMessage" class="message" role="status" aria-live="polite"></p>
+        </article>
+
+        <article class="panel">
+          <h2>Entrar</h2>
+          <form id="loginForm" novalidate>
+            <label>
+              E-mail
+              <input id="loginEmail" name="email" type="email" autocomplete="email" maxlength="120" required>
+            </label>
+            <label>
+              Senha
+              <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+            </label>
+            <button id="loginButton" type="submit">Entrar</button>
+          </form>
+          <p id="loginMessage" class="message" role="status" aria-live="polite"></p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <h2>Catalogo de produtos</h2>
+            <p>Encontre itens disponiveis na loja Mercantis.</p>
+          </div>
+          <label class="search-label">
+            Buscar
+            <input id="productSearch" maxlength="80" placeholder="Nome ou descricao">
+          </label>
+        </div>
+        <div id="productList" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="grid two-columns">
+        <article id="cart" class="panel">
+          <h2>Carrinho</h2>
+          <ul id="cartItems" class="cart-list"></ul>
+          <p class="total">Total: <span id="cartTotal">R$ 0,00</span></p>
+          <div class="button-row">
+            <button id="checkoutButton" type="button">Finalizar compra</button>
+            <button id="clearCartButton" type="button" class="secondary">Limpar carrinho</button>
+          </div>
+          <p id="checkoutMessage" class="message" role="status" aria-live="polite"></p>
+        </article>
+
+        <article class="panel">
+          <h2>Resumo do pedido</h2>
+          <p class="hint">Informe os dados de entrega para concluir a compra.</p>
+          <label>
+            Entrega
+            <input id="shippingAddress" maxlength="120" placeholder="Rua, numero e bairro">
+          </label>
+          <label>
+            Pagamento
+            <select id="paymentMethod">
+              <option value="Pix">Pix</option>
+              <option value="Cartao">Cartao de credito</option>
+              <option value="Boleto">Boleto</option>
+            </select>
+          </label>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Mercantis - portal de compras online</p>
+    </footer>
+  </body>
+</html>
